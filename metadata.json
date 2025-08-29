@@ -1,0 +1,5 @@
+{
+  "name": "Text to Bangla Translator",
+  "description": "An intelligent translation app that converts text, DOCX, and PPTX files to Bengali. It leverages Gemini to provide accurate translations while preserving the original file format for documents.",
+  "requestFramePermissions": []
+}
